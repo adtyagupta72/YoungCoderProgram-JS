@@ -1,0 +1,141 @@
+// console.log("Hello SkillVerse!")
+
+//console.log() print anything (message, data, value....) on console/terminal window
+
+// console.log("Darsh Agrawal, Is a good boy!")
+// console.log("Jivitesh Agrawal, is a smart boy!")
+
+//How to run/execute a javascript file
+//1. Go to terminal
+//2. type command: node filename.js
+//Example: node JSPractice.js
+
+/*
+************************* - 1
+*                       * - 2
+*      Adtya Gupta      * - 3
+*                       * - 4
+************************* - 5
+*/
+
+// console.log("*************************")
+// console.log("*                       *")
+// console.log("*      Adtya Gupta      *")
+// console.log("*                       *")
+// console.log("*************************")
+
+/*
+Human - Hindi, English, Marathi, Sanskrit
+Language - English
+    Letters - A, B, C, D......Z
+    Words - Cat, Walk, Hi, Hello.... - Dictionary
+    Sentence Rules - I am going home, How are you?, Food is eating me.....
+    Meaning - Valid
+
+Computer - Machine language
+    Letters - 1, 0
+    Words - 1101100010, 0001010011....
+    Sentance rules - Syntax
+    Meaning - Semantic - 5 + 2 (correct),  2 = 3
+
+
+*/
+
+// 1. Console.log
+// 2. Variables 
+// 3. Data Types
+
+//"abc..." - String
+// Yes / No - Boolean - Decision making
+// 1, 2, 999 - Numbers
+    // 12 - Integer (without decimal)
+    //12.12 - Float (with decimal)
+
+// let name = "Adtya Gupta"
+// // name is a variable with String data type with value Adtya Gupta in it!
+
+// let num = 12
+// // num is a variable with integer number data type with 12 value in it
+
+// let num1 = 12.12
+// // num1 is a variable with float number data type with 12.12 value in it
+
+// let isDone = true
+// // isDone is a variable with Boolean data type with true value in it
+
+// let number1         = 10    
+// //declaration & Initialisation
+
+// let number2 = 20
+
+// let sum = number1 + number2
+
+// console.log(sum)
+
+//4. Operators
+
+//operand1 operator operand2 => result return
+// +, -, *, /, % (Modulus - return the remainder after division)
+// < - Less then => 5 < 7
+// > - greater then => 8 > 5 
+// = - assignment => num = 5 => 5 is assigned to num
+// == - equality => returns true / false => num == 5 => true | num == 7 => false
+// <= - less then equals to => num <= 6 => true | num <= 5 => true | num <= 4 => false
+// >= - greater then equals => num >= 4 => true | num >= 5 => true | num >= 7 => false
+
+
+// console.log( 5 + 10 )
+// console.log(10 - 5)
+// console.log(2 * 5)
+// console.log(10/2)
+// console.log(15 % 7)
+
+// let num1 = 5
+// let num2 = 10
+// let result = num1 + num2
+// console.log(result)
+
+// num1 = 5
+// num2 = 10
+// result = num1 - num2
+// console.log(result)
+
+// num1 = 5
+// num2 = 10
+// result = num1 * num2
+// console.log(result)
+
+
+// num1 = 5
+// num2 = 10
+// result = num1 / num2
+// console.log(result)
+
+
+// num1 = 5
+// num2 = 10
+// result = num1 % num2
+// console.log(result)
+
+// let num = 5
+// let result = false
+
+// result = num < 4
+// result = num > 4
+// result = num > 6
+// result = num == 6
+// result = num == 5
+// result = num <= 6
+// result = num <= 5
+// result = num <= 4
+// result = num >= 6
+// result = num >= 5
+// result = num >= 4
+// console.log(result)
+
+let buyBiscuit = true
+
+if(buyBiscuit)
+    console.log("I have to buy some biscuits!")
+else
+    console.log("I don't have to buy biscuits!")
