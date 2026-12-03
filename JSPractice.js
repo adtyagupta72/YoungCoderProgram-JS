@@ -133,9 +133,98 @@ Computer - Machine language
 // result = num >= 4
 // console.log(result)
 
-let buyBiscuit = true
+// let buyBiscuit = true
 
-if(buyBiscuit)
-    console.log("I have to buy some biscuits!")
-else
-    console.log("I don't have to buy biscuits!")
+// if(buyBiscuit)
+//     console.log("I have to buy some biscuits!")
+// else
+//     console.log("I don't have to buy biscuits!")
+
+// let age = 16
+// //console.log(age > 17)
+// if(age > 17)
+// {
+//     console.log("A")
+// }
+// else if(age < 18)
+// {
+//     console.log("B")
+// }
+// else if(age < 10)
+// {
+//     console.log("C")
+// }
+// else
+// {
+//     console.log("D")
+// }
+// if
+// if-else
+// if-else-if
+// nested if
+
+// let holiday = false
+// let sunny = false
+
+// if(holiday == true)
+// {
+//     if(sunny == true)
+//         console.log("Have a sunny holiday!")
+//     else
+//         console.log("Have a good holiday!")
+// }
+// else
+// {
+//     if(sunny == true)
+//     {
+//         console.log("Go to school with an umbrella!")
+//     }
+//     else
+//         console.log("Go to School!")
+// }
+
+// =   => Assignment operator => assign
+// ==  => equality operator => check if value is equal
+// === => Strict equality operator => check if value and type is equal
+
+// let a = 10
+/*
+a's value => 10
+a's type => number
+*/
+
+// let b = "10"
+// b's value => "20"
+// b's type => String
+
+// console.log(a == 10)
+// console.log(a === 10)
+// console.log(a == "10")  
+// console.log(a === "10")
+// console.log(a === b)
+//          start       start of itteration     end of itteration
+// for( initialisation; condition;          step - increment / decrement )
+// {
+//     execute
+// }
+
+for(let count = 1; count <= 3; count = count + 1)
+{
+    console.log("-------------------------")
+    console.log("Running, count = ", count)
+    console.log("-------------------------")
+}
+/*
+initialisation  count => 1
+condition check count => 1 => t
+execute the body
+step            count => 2
+condition check count => 2 => t
+execute the body
+step            count => 3
+condition check count => 3 => t
+execute the body
+step            count => 4
+condition check count => 4 => f
+
+*/
