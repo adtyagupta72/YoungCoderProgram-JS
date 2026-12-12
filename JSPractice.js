@@ -228,3 +228,97 @@ step            count => 4
 condition check count => 4 => f
 
 */
+
+/*
+count = 100               //Initialisation
+count >= 0            //Condition => true
+-----------------------------
+Pick Cycle
+Travle to the destination
+Pick up the parcel
+Return to the source
+Place the parcel at correct Place
+-----------------------------
+Count++ => count = count + 1        //Increment / decrement
+count--
+
+======================
+For loop syntax
+for( A ; B ; C )
+A = Inisitalisation
+B = Condition
+C = Increment / Decrement
+
+for(initialisation; condition; increment/decrement)
+{
+    //code / work
+}
+
+Step 1 -> Initialisation
+    |
+Step 2 -> Condition if true
+    |
+Step 3 -> execute code
+    |
+Step 4 -> Increment / Decrement -> go to Step 2
+*/
+
+// for( ; ; )
+
+// for( let count = 0 ; count <= 1000 ; count++ )
+// {
+//     console.log("Count: ", count)
+// }
+
+// for( let count = 1000; count >= 0; count-- )
+// {
+//     console.log("Count: ", count)
+// }
+
+/*
+
+**********
+**********
+**********
+**********
+**********
+**********
+**********
+**********
+**********
+**********
+*/
+
+// for( let count = 0; count < 10; count++)
+// {
+//     console.log("**********")
+// }
+
+/*
+*
+**
+***
+****
+*****
+******
+*******
+********
+*********
+rows = 9
+Max stars = 9
+*/
+
+for(let count = 0; count < 9; count++)
+{
+    let str = ""
+    for(let count1 = 0; count1 < count+1; count1++)
+        str += "*"
+
+    console.log(str)
+}
+
+/*
+count   0   1   2
+count1  0   1   2
+***
+*/
