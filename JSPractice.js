@@ -323,25 +323,57 @@ count1  0   1   2
 ***
 */
 
-let days = 1
-let grain = 1
-while(grain < 1000)
-{
-    days++
-    grain = grain * 2
-}
-console.log(`Sum of 12 and 13 is ${12+13}`)
-console.log(`Grain: ${grain}, Days: ${days}`)
+// let days = 1
+// let grain = 1
+// while(grain < 1000)
+// {
+//     days++
+//     grain = grain * 2
+// }
+// console.log(`Sum of 12 and 13 is ${12+13}`)
+// console.log(`Grain: ${grain}, Days: ${days}`)
 /*
 days    0,1,2,3,4,5,.......,X,X+1
 grain   1,2,4,8,16,32.....512,1024*/
 //A pump adds 15 litres every minute. How many minutes until the 100-litre tank is full?
 
-let water = 0
-let minutes = 0
-while(water < 100)
+// let water = 0
+// let minutes = 0
+// while(water < 100)
+// {
+//     water = water + 15
+//     minutes++
+// }
+// console.log(`Tank of 100 liters will be filled by ${water} Liters in ${minutes} Minutes!`)
+
+// Do While loop
+
+// let n = 10
+// while(n < 5) 
+// {
+//   console.log("while loop:", n);    // never runs
+// }
+
+// do 
+// {
+//   console.log("do...while loop:", n); // runs once, THEN checks
+// } 
+// while(n < 5)
+
+// let score = 5
+// do {
+//   score = score * 2
+//   console.log("Score:", score)
+// }
+// while (score < 50)
+
+
+for(let n = 1; n < 9; n++)
 {
-    water = water + 15
-    minutes++
+    if(n == 3)
+        continue
+    else
+        console.log("Crossing the stone:", n)
+    if(n == 6)
+        break
 }
-console.log(`Tank of 100 liters will be filled by ${water} Liters in ${minutes} Minutes!`)
