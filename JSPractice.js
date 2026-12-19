@@ -208,12 +208,12 @@ a's type => number
 //     execute
 // }
 
-for(let count = 1; count <= 3; count = count + 1)
-{
-    console.log("-------------------------")
-    console.log("Running, count = ", count)
-    console.log("-------------------------")
-}
+// for(let count = 1; count <= 3; count = count + 1)
+// {
+//     console.log("-------------------------")
+//     console.log("Running, count = ", count)
+//     console.log("-------------------------")
+// }
 /*
 initialisation  count => 1
 condition check count => 1 => t
@@ -308,17 +308,40 @@ rows = 9
 Max stars = 9
 */
 
-for(let count = 0; count < 9; count++)
-{
-    let str = ""
-    for(let count1 = 0; count1 < count+1; count1++)
-        str += "*"
+// for(let count = 0; count < 9; count++)
+// {
+//     let str = ""
+//     for(let count1 = 0; count1 < count+1; count1++)
+//         str += "*"
 
-    console.log(str)
-}
+//     console.log(str)
+// }
 
 /*
 count   0   1   2
 count1  0   1   2
 ***
 */
+
+let days = 1
+let grain = 1
+while(grain < 1000)
+{
+    days++
+    grain = grain * 2
+}
+console.log(`Sum of 12 and 13 is ${12+13}`)
+console.log(`Grain: ${grain}, Days: ${days}`)
+/*
+days    0,1,2,3,4,5,.......,X,X+1
+grain   1,2,4,8,16,32.....512,1024*/
+//A pump adds 15 litres every minute. How many minutes until the 100-litre tank is full?
+
+let water = 0
+let minutes = 0
+while(water < 100)
+{
+    water = water + 15
+    minutes++
+}
+console.log(`Tank of 100 liters will be filled by ${water} Liters in ${minutes} Minutes!`)
